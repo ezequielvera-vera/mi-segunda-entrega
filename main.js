@@ -6,7 +6,7 @@ const productos = [
 
 let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
 
-const listaDeProducto = document.getElementById(`lista-productos `);
+const listaDeProducto = document.getElementById(`lista-productos`);
 const carritoDiv = document.getElementById("carrito");
 
 function mostrarProductos() {
@@ -55,7 +55,7 @@ function agregarAlcarrito(id) {
 }
 
 listaDeProducto.addEventListener("click", (e) => {
-  if (e.target.tagname === "BUTTON") {
+  if (e.target.tagName === "BUTTON") {
     const id = parseInt(e.target.getAttribute("data-id"));
     agregarAlcarrito(id);
   }
